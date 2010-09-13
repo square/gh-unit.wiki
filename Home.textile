@@ -1,1 +1,1 @@
-Welcome to the gh-unit wiki!
+See the "README":http://github.com/gabriel/gh-unit/blob/master/README.md
