@@ -1,1 +1,1 @@
-Download GHUnitIOS-0.4.23.zip, and unzip it.
+Download GHUnitIOS-0.4.23.zip from downloads, and unzip it.
