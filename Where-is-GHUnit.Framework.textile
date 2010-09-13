@@ -1,3 +1,1 @@
-# download the source
-# change current directory to Project or Project-IPhone
-# run "make" in terminal. Try to change the Target's Base SDK if you got no "iphoneos4.1" error.
+Download GHUnitIOS-0.4.23.zip, and unzip it.
