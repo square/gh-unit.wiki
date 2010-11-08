@@ -1,3 +1,5 @@
 See the "README":http://github.com/gabriel/gh-unit/blob/master/README.md
 
 [[Where is GHUnitIOS.Framework]]
+
+Visual setup guide:http://4arrowsmedia.com/2010/09/ghunit-setup/
